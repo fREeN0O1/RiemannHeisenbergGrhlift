@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "suite": "STarAGI-ASTF v12.0 Rigorous Referee Audit (y_max=2,000,000 | Grid-1200 | ALL 305 Conductors | C^inf K\u00e4hler-Ricker)",
+    "timestamp_utc": "2026-11-21T10:10:23.354457+00:00",
+    "environment_mode": "Local_CPU",
+    "hardware": "Native_CPU_IEEE754_Float64 (x86_64)",
+    "zero_io_compute_sec": 0.9497,
+    "engine_code_sha256": "4dca05947cd76286b118e590e34c50e8edb72ce088c5e076336e96fb63c32f68"
+  },
+  "results": {
+    "y_window": [
+      15874,
+      2000000
+    ],
+    "n_grid": 1200,
+    "du_step": 0.004034,
+    "nonzero_prime_powers_le_2M": 149235,
+    "total_fundamental_discriminants_q_le_1000": 305,
+    "all_305_grh_sqrt_audit": {
+      "median_max_abs_G_over_sqrt_y": 1.4372,
+      "p95_max_abs_G_over_sqrt_y": 2.3613,
+      "max_across_all_305_conductors": 2.9732,
+      "worst_discriminant": -643
+    },
+    "referee_marchenko_pastur_table": [
+      {
+        "M_Conductors": 25,
+        "Max_q": 996,
+        "M0_Raw_Cond": 66463.122,
+        "M6_FD_H2_Cond": 1.96,
+        "M8_Kahler_Ricker_Cond": 4.194,
+        "MP_Theoretical_Floor": 1.789,
+        "M6_Ratio_to_MP_Floor": 1.096,
+        "M8_Ratio_to_MP_Floor": 2.327,
+        "Cut_M0_to_M6_FD_x": 33909.8,
+        "Cut_M0_to_M8_Ricker_x": 15847.2,
+        "M0_EffRank": 4.42,
+        "M6_FD_EffRank": 24.5,
+        "M8_Ricker_EffRank": 22.96,
+        "M0_Max_OffDiag": 0.9583,
+        "M6_FD_Max_OffDiag": 0.113,
+        "M8_Ricker_Max_OffDiag": 0.2478
+      },
+      {
+        "M_Conductors": 50,
+        "Max_q": 996,
+        "M0_Raw_Cond": 901520.896,
+        "M6_FD_H2_Cond": 2.905,
+        "M8_Kahler_Ricker_Cond": 11.496,
+        "MP_Theoretical_Floor": 2.289,
+        "M6_Ratio_to_MP_Floor": 1.269,
+        "M8_Ratio_to_MP_Floor": 4.968,
+        "Cut_M0_to_M6_FD_x": 310334.2,
+        "Cut_M0_to_M8_Ricker_x": 78420.4,
+        "M0_EffRank": 4.74,
+        "M6_FD_EffRank": 48.12,
+        "M8_Ricker_EffRank": 41.94,
+        "M0_Max_OffDiag": 0.9717,
+        "M6_FD_Max_OffDiag": 0.1289,
+        "M8_Ricker_Max_OffDiag": 0.2656
+      },
+      {
+        "M_Conductors": 100,
+        "Max_q": 996,
+        "M0_Raw_Cond": 21759553.984,
+        "M6_FD_H2_Cond": 4.776,
+        "M8_Kahler_Ricker_Cond": 51.24,
+        "MP_Theoretical_Floor": 3.282,
+        "M6_Ratio_to_MP_Floor": 1.455,
+        "M8_Ratio_to_MP_Floor": 15.363,
+        "Cut_M0_to_M6_FD_x": 4556020.5,
+        "Cut_M0_to_M8_Ricker_x": 424659.5,
+        "M0_EffRank": 4.85,
+        "M6_FD_EffRank": 92.14,
+        "M8_Ricker_EffRank": 70.2,
+        "M0_Max_OffDiag": 0.9836,
+        "M6_FD_Max_OffDiag": 0.2021,
+        "M8_Ricker_Max_OffDiag": 0.3271
+      },
+      {
+        "M_Conductors": 200,
+        "Max_q": 996,
+        "M0_Raw_Cond": 305469477.13,
+        "M6_FD_H2_Cond": 11.866,
+        "M8_Kahler_Ricker_Cond": 1981.381,
+        "MP_Theoretical_Floor": 5.663,
+        "M6_Ratio_to_MP_Floor": 2.095,
+        "M8_Ratio_to_MP_Floor": 341.208,
+        "Cut_M0_to_M6_FD_x": 25743256.1,
+        "Cut_M0_to_M8_Ricker_x": 154170.0,
+        "M0_EffRank": 4.9,
+        "M6_FD_EffRank": 169.97,
+        "M8_Ricker_EffRank": 101.92,
+        "M0_Max_OffDiag": 0.9955,
+        "M6_FD_Max_OffDiag": 0.1961,
+        "M8_Ricker_Max_OffDiag": 0.3595
+      },
+      {
+        "M_Conductors": 305,
+        "Max_q": 996,
+        "M0_Raw_Cond": 1851849447.495,
+        "M6_FD_H2_Cond": 25.411,
+        "M8_Kahler_Ricker_Cond": 531929.359,
+        "MP_Theoretical_Floor": 9.202,
+        "M6_Ratio_to_MP_Floor": 2.761,
+        "M8_Ratio_to_MP_Floor": 55840.428,
+        "Cut_M0_to_M6_FD_x": 72875898.1,
+        "Cut_M0_to_M8_Ricker_x": 3481.4,
+        "M0_EffRank": 4.86,
+        "M6_FD_EffRank": 237.6,
+        "M8_Ricker_EffRank": 118.59,
+        "M0_Max_OffDiag": 0.9955,
+        "M6_FD_Max_OffDiag": 0.2021,
+        "M8_Ricker_Max_OffDiag": 0.3595
+      }
+    ],
+    "kahler_ricker_bandwidth_sweep": [
+      {
+        "sigma_u": 0.006,
+        "nyquist_gamma_cutoff": 166.7,
+        "cond_number_ALL_305": 118.684,
+        "ratio_to_MP_floor": 12.723,
+        "eff_rank_ALL_305": 200.18,
+        "max_abs_off_diag": 0.228
+      },
+      {
+        "sigma_u": 0.01,
+        "nyquist_gamma_cutoff": 100.0,
+        "cond_number_ALL_305": 2430.777,
+        "ratio_to_MP_floor": 258.182,
+        "eff_rank_ALL_305": 155.39,
+        "max_abs_off_diag": 0.2848
+      },
+      {
+        "sigma_u": 0.015,
+        "nyquist_gamma_cutoff": 66.7,
+        "cond_number_ALL_305": 531929.359,
+        "ratio_to_MP_floor": 55840.428,
+        "eff_rank_ALL_305": 118.59,
+        "max_abs_off_diag": 0.3595
+      },
+      {
+        "sigma_u": 0.025,
+        "nyquist_gamma_cutoff": 40.0,
+        "cond_number_ALL_305": 56768666025.711,
+        "ratio_to_MP_floor": 5818142654.173,
+        "eff_rank_ALL_305": 78.81,
+        "max_abs_off_diag": 0.4743
+      },
+      {
+        "sigma_u": 0.04,
+        "nyquist_gamma_cutoff": 25.0,
+        "cond_number_ALL_305": 783315322081.641,
+        "ratio_to_MP_floor": 77327675417.79,
+        "eff_rank_ALL_305": 51.56,
+        "max_abs_off_diag": 0.5891
+      },
+      {
+        "sigma_u": 0.065,
+        "nyquist_gamma_cutoff": 15.4,
+        "cond_number_ALL_305": 11084628879033.74,
+        "ratio_to_MP_floor": 1023507227520.089,
+        "eff_rank_ALL_305": 32.12,
+        "max_abs_off_diag": 0.6721
+      }
+    ],
+    "adversarial_off_critical_snr_test": [
+      {
+        "injected_beta": 0.5,
+        "raw_M0_anomaly_Z_score": 0.444,
+        "kahler_ricker_M8_anomaly_Z_score": 1.218,
+        "snr_gain_M8_over_M0_x": 1.0
+      },
+      {
+        "injected_beta": 0.55,
+        "raw_M0_anomaly_Z_score": 0.445,
+        "kahler_ricker_M8_anomaly_Z_score": 2.039,
+        "snr_gain_M8_over_M0_x": 4.58
+      },
+      {
+        "injected_beta": 0.65,
+        "raw_M0_anomaly_Z_score": 0.451,
+        "kahler_ricker_M8_anomaly_Z_score": 5.596,
+        "snr_gain_M8_over_M0_x": 12.42
+      },
+      {
+        "injected_beta": 0.75,
+        "raw_M0_anomaly_Z_score": 0.493,
+        "kahler_ricker_M8_anomaly_Z_score": 25.712,
+        "snr_gain_M8_over_M0_x": 52.15
+      }
+    ]
+  }
+}
